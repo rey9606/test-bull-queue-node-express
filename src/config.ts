@@ -2,7 +2,7 @@ import { QueueOptions } from 'bull';
 
 const redisConfig = {
   host: 'localhost',
-  port: 6379,
+  port: 6378,
 };
 
 export const bullBoardQueues: any[] = [];
